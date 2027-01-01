@@ -1,0 +1,113 @@
+{
+  "_comment": "Maps logical operations to the MCP tool names and argument templates of the server under test. '{name}' style placeholders are filled by the runner; a value that is exactly '{x}' keeps its original type.",
+  "list_flavors": {
+    "tool": "list_flavors",
+    "args": {
+      "region": "{region}"
+    }
+  },
+  "list_templates": {
+    "tool": "list_templates",
+    "args": {
+      "region": "{region}"
+    }
+  },
+  "create": {
+    "tool": "create_sandbox",
+    "args": {
+      "name": "{name}",
+      "flavor": "{flavor}",
+      "template": "{template}",
+      "ttl_seconds": "{ttl}",
+      "region": "{region}"
+    }
+  },
+  "describe": {
+    "tool": "describe_sandbox",
+    "args": {
+      "id": "{id}",
+      "region": "{region}"
+    }
+  },
+  "list": {
+    "tool": "list_sandboxes",
+    "args": {
+      "region": "{region}",
+      "limit": 200
+    }
+  },
+  "exec": {
+    "tool": "exec_command",
+    "args": {
+      "id": "{id}",
+      "cmd": "{cmd}",
+      "region": "{region}"
+    }
+  },
+  "open_port": {
+    "tool": "open_port",
+    "args": {
+      "id": "{id}",
+      "port": 8080,
+      "region": "{region}"
+    }
+  },
+  "close_port": {
+    "tool": "close_port",
+    "args": {
+      "id": "{id}",
+      "port": 8080,
+      "region": "{region}",
+      "confirm": true
+    }
+  },
+  "usage": {
+    "tool": "get_usage",
+    "args": {
+      "id": "{id}",
+      "region": "{region}"
+    }
+  },
+  "stop": {
+    "tool": "stop_sandbox",
+    "args": {
+      "id": "{id}",
+      "region": "{region}",
+      "confirm": true
+    }
+  },
+  "start": {
+    "tool": "start_sandbox",
+    "args": {
+      "id": "{id}",
+      "region": "{region}",
+      "confirm": true
+    }
+  },
+  "get_network": {
+    "tool": "get_network",
+    "args": {
+      "id": "{id}",
+      "region": "{region}"
+    }
+  },
+  "delete": {
+    "tool": "delete_sandbox",
+    "args": {
+      "id": "{id}",
+      "region": "{region}",
+      "confirm": true
+    }
+  },
+  "_response_paths": {
+    "id": [
+      "id",
+      "resource_id",
+      "sandbox_id"
+    ],
+    "status": [
+      "status",
+      "state"
+    ]
+  }
+}
