@@ -1,5 +1,7 @@
 # MCP agent-journey tester
 
+[![CI](https://github.com/aparnabn/mcp-agent-journey-tester/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aparnabn/mcp-agent-journey-tester/actions/workflows/ci.yml)
+
 Drives an MCP (Model Context Protocol) server over stdio **the way a customer's AI agent would**: discover tools, make mistakes, create a resource, run commands, expose a port, stop and start, clean up. It records latency per step and a *friction list* of everything that would make an agent (or its developer) struggle.
 
 > **How this was built:** outcome-directed agentic engineering. Aparna Narayana wrote the specs, test harnesses, acceptance gates and verification loops; AI coding agents wrote much of the code; she reviewed, tested and decided what shipped.
